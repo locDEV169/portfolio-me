@@ -72,6 +72,18 @@ export const projects: Project[] = [
         src: "/images/projects/girl-night-out/10.jpg",
         alt: "Closing frame from girl night out",
       },
+      {
+        src: "/images/projects/girl-night-out/11.jpg",
+        alt: "Night-out portrait frame 11",
+      },
+      {
+        src: "/images/projects/girl-night-out/12.jpg",
+        alt: "Night-out portrait frame 12",
+      },
+      {
+        src: "/images/projects/girl-night-out/13.jpg",
+        alt: "Night-out portrait frame 13",
+      },
     ],
     tags: ["night-out", "portrait", "fashion"],
   },
