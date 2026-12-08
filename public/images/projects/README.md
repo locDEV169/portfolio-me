@@ -20,6 +20,7 @@ public/images/projects/<slug>/
 
 ## Current local sets
 
+- `merry-christmas-in-the-rain/` — from `noel chị Nhi/render_2` (cover LOC07291 / 23.jpg + 34 frames `01.jpg`–`34.jpg`)
 - `girl-night-out/` — from `_inbox/girl_night_out` (10 frames)
 - `cosplay-day/` — from `render_mia_happy_potter` (cover LOC02893 + 9 frames)
 - `ao-dai/` — from `raw_ao_dai_Ha/render` (cover LOC07860 / 17.jpg + 17 frames)

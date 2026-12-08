@@ -88,6 +88,159 @@ export const projects: Project[] = [
     tags: ["night-out", "portrait", "fashion"],
   },
   {
+    slug: "merry-christmas-in-the-rain",
+    title: "Merry Christmas in the Rain",
+    type: "photo",
+    category: "Christmas",
+    location: "Da Nang, Viet Nam",
+    year: "2026",
+    summary:
+      "Rain-beaded clear umbrellas, warm streetlamps, and festive pine lights — an evening Christmas portrait set in the rain.",
+    cover: {
+      src: "/images/projects/merry-christmas-in-the-rain/cover.jpg",
+      alt: "Christmas portrait under a rain-beaded clear umbrella with warm streetlamp glow",
+    },
+    gallery: [
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/01.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/02.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/03.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/04.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/05.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/06.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/07.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/08.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/09.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/10.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/11.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/12.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/13.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/14.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/15.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/16.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/17.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/18.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/19.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/20.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/21.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/22.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/23.jpg",
+        alt: "Merry Christmas in the Rain cover frame in gallery",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/24.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/25.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/26.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/27.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/28.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/29.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/30.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/31.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/32.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/33.jpg",
+        alt: "Merry Christmas in the Rain portrait frame",
+      },
+      {
+        src: "/images/projects/merry-christmas-in-the-rain/34.jpg",
+        alt: "Merry Christmas in the Rain closing portrait frame",
+      },
+    ],
+    tags: ["christmas", "rain", "portrait"],
+  },
+  {
     slug: "cosplay-day",
     title: "Cosplay Party",
     type: "photo",
