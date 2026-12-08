@@ -97,7 +97,7 @@ export const projects: Project[] = [
     summary:
       "Rain-beaded clear umbrellas, warm streetlamps, and festive pine lights — an evening Christmas portrait set in the rain.",
     cover: {
-      src: "/images/projects/merry-christmas-in-the-rain/cover.jpg",
+      src: "/images/projects/merry-christmas-in-the-rain/20.jpg",
       alt: "Christmas portrait under a rain-beaded clear umbrella with warm streetlamp glow",
     },
     gallery: [
