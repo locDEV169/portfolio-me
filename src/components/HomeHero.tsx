@@ -62,6 +62,7 @@ export function HomeHero() {
               src={heroFrame(previous).src}
               alt=""
               fill
+              loading="eager"
               sizes="100vw"
               className="object-cover object-center"
             />
@@ -77,7 +78,8 @@ export function HomeHero() {
             src={current.src}
             alt={current.alt}
             fill
-            priority
+            loading="eager"
+            fetchPriority="high"
             sizes="100vw"
             className="hero-ken-burns object-cover object-center"
           />
@@ -155,6 +157,7 @@ export function HomeHero() {
                             src={project.cover.src}
                             alt=""
                             fill
+                            loading="eager"
                             sizes="96px"
                             className="object-cover"
                           />

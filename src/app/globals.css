@@ -47,6 +47,32 @@ body {
   font-family: var(--font-body), system-ui, sans-serif;
 }
 
+/* Opening intro gate — applied pre-paint by inline script in RootLayout */
+html[data-intro="active"] body {
+  overflow: hidden;
+}
+
+html[data-intro="active"] #site-shell {
+  opacity: 0;
+  visibility: hidden;
+}
+
+html[data-intro="active"] .fade-up-hero,
+html[data-intro="active"] .hero-intro-enter,
+html[data-intro="active"] .hero-ken-burns {
+  animation-play-state: paused;
+}
+
+html[data-intro="revealing"] #site-shell {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 550ms var(--ease-out);
+}
+
+html[data-intro="done"] #lockiee-intro {
+  display: none;
+}
+
 ::selection {
   background: var(--accent);
   color: var(--inverse-fg);
